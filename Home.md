@@ -12,7 +12,7 @@ Welcome to the Compose-Basic-App wiki!
 }
 
 
-\begin{multiitem}[leftmargin=0.2cm]
+        \begin{multiitem}[leftmargin=0.2cm]
          \item \textbf{Programming:} % Category
         {C/C++, Kotlin, Java, Python*}
         
